@@ -1,6 +1,166 @@
 # Blog post content (EN + ES). Body HTML only; the page shell is added by make_blog.py.
 POSTS = [
  {
+  "slug": "price-lock-guarantee-clauses", "es_slug": "garantia-de-precio-fijo-clausulas", "date": "2026-12-09",
+  "en": {
+   "title": 'Price Lock Guarantees: 4 Clauses to Read First',
+   "desc": 'Price lock guarantees only cover part of your bill. Read these 4 clauses on fees, discounts, plan changes and eligibility before you rely on one.',
+   "summary": 'Price lock guarantees only cover part of your bill. Read these 4 clauses on fees, discounts, plan changes and eligibility before you rely on one.',
+   "body": """
+<h2>Quick answer</h2>
+<p>A price lock or price guarantee usually freezes only your plan's base monthly rate. Taxes, carrier fees, surcharges, discounts and add-ons are typically excluded, so your total bill can still rise. Before you count on a lock, read four clauses: what's excluded, whether your discounts are locked, what changes void or reset it, and whether you actually qualify. If your bill went up anyway, the excluded charges are where to push back.</p>
+<p><b>Want us to handle it? No savings, no fee.</b> → <a href="https://www.feearmor.com/intake">Send us your bill</a></p>
+<h2>Why price locks exist (and why bills still go up)</h2>
+<p>Price locks became a major selling point in 2025. Verizon launched a 3-year price lock on its myPlan and myHome plans in April 2025, and Comcast introduced a 5-year price guarantee for new Xfinity Internet customers the same month. T-Mobile's Experience plans came with a 5-year price guarantee on talk, text and data.</p>
+<p>The catch is in the definitions. Verizon's terms apply the guarantee to the base monthly rate for talk, text and data and exclude taxes, fees, surcharges, additional discounts or promotions, and third-party services. T-Mobile's price lock terms likewise exclude taxes and fees, limited-time promotions, per-use charges and third-party services. Meanwhile, carriers kept raising the fees that sit outside the lock in 2026. Our guides to the <a href="https://www.feearmor.com/blog/t-mobile-telco-recovery-fee">T-Mobile Telco Recovery Fee</a> and the <a href="https://www.feearmor.com/blog/verizon-economic-adjustment-charge">Verizon Economic Adjustment Charge</a> show how those lines grow.</p>
+<p>Locks can also disappear. Verizon stopped offering the 3-year lock on new myPlan enrollments starting June 16, 2026; customers who enrolled before that date keep it for their original 3 years.</p>
+<h2>How to check what your lock actually covers</h2>
+<ol>
+<li><b>Find the guarantee's name and start date.</b> Check your order confirmation, your online account or the plan details page.</li>
+<li><b>Pull up the provider's terms.</b> Search the provider's site for its price lock or price guarantee terms and save a copy or screenshot.</li>
+<li><b>Compare two bills.</b> Put your first bill under the lock next to your latest one.</li>
+<li><b>Split the increase.</b> Separate the plan charge from taxes, carrier fees, add-ons and discounts. If the plan charge is the same, the increase came from items outside the lock.</li>
+<li><b>Check your discounts.</b> See whether an autopay or bundle discount shrank or disappeared.</li>
+<li><b>Review any recent changes.</b> Note any plan switch or line change since you enrolled, since that can reset or void a lock.</li>
+</ol>
+<h2>The 4 clauses to read first</h2>
+<p><b>Clause 1: What's excluded.</b> Expect taxes, government fees, carrier-imposed fees, surcharges and third-party services to sit outside the lock. Those are the lines that can still go up.</p>
+<p><b>Clause 2: Discounts and promotions.</b> Locks generally protect the base rate, not the discounts layered on top. When Verizon announced its lock, reporters noted nothing in the fine print locked autopay discounts, so a discount change could still raise your bill. Verizon's terms also exclude additional plan discounts and promotions.</p>
+<p><b>Clause 3: What voids, resets or ends it.</b> Verizon said changing your myPlan resets the 3-year lock. Analysis of the terms found the guarantee can be void if you remove lines or move to an ineligible plan. For T-Mobile's Experience plans, adding or changing lines does not extend or reset the 5-year term.</p>
+<p><b>Clause 4: Who qualifies.</b> Many guarantees apply only to new customers or specific plans. Xfinity's 5-year guarantee is for new Xfinity Internet customers and requires paperless billing, with no annual contract. Verizon's postpaid lock now applies only to myPlan customers who enrolled before June 16, 2026.</p>
+<div style="overflow-x:auto;margin:0 0 16px">
+<table style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Provider guarantee</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Length</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Common exclusions</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Who gets it</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">What to ask for</th></tr></thead>
+<tbody>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Verizon myPlan price lock</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">3 years</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Taxes, fees, surcharges, extra discounts/promos, third-party services</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">myPlan customers enrolled before June 16, 2026</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Confirm your lock end date; ask for credits if base rate rose</td></tr>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Verizon Prepaid price lock</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">3 years</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Taxes and fees</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Verizon Prepaid phone plans</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Confirm base rate is unchanged</td></tr>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">T-Mobile Experience plans</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">5 years</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Taxes and fees; covers talk, text, data</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Customers on Experience plans</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Ask for a credit if a carrier fee rose</td></tr>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Xfinity 5-Year Price Guarantee</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">5 years</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Check your terms; requires paperless billing</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">New Xfinity Internet customers</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Confirm guarantee is on your account</td></tr>
+</tbody>
+</table>
+</div>
+<h2>What to say when you call</h2>
+<div class="callout"><b>You:</b> Hi, I'm on a price lock, but my bill has gone up. I'd like to go over why.</div>
+<div class="callout"><b>Rep:</b> Your plan price hasn't changed. The increase is from fees.</div>
+<div class="callout"><b>You:</b> I understand those are outside the lock. I'd like to speak with the retention or loyalty team about the total I'm paying.</div>
+<div class="callout"><b>Rep:</b> One moment.</div>
+<div class="callout"><b>You:</b> My total bill is up [amount] since I enrolled. I've seen [competing offer] for [price]. What can you do to bring my total back to where it was?</div>
+<div class="callout"><b>Rep:</b> I can offer a monthly credit.</div>
+<div class="callout"><b>You:</b> Thanks. Can you confirm that taking this credit won't change my plan or reset or void my price lock? And please confirm the date my lock ends.</div>
+<div class="callout"><b>Rep:</b> It won't affect your plan.</div>
+<div class="callout"><b>You:</b> Great. Please note that on the account and give me a reference number.</div>
+<p>For more lines to use, see our <a href="https://www.feearmor.com/blog/retention-department-script">retention department script</a>.</p>
+<h2>Example: the lock held, the bill didn't</h2>
+<p><i>Example (hypothetical, round numbers):</i> A family's plan charge stays flat under a price lock, but carrier fees rise and an autopay discount drops off after a payment-method change. Their total climbs even though the lock "worked." After a call to retention, they get a $30 monthly credit and the discount restored, without changing plans.</p>
+<p><b>Savings math:</b> Save $30/mo = $360/yr. Our 40% fee is $144. You keep $216 in year one and 100% after. <a href="https://www.feearmor.com/intake"><b>Send us your bill. No savings, no fee.</b></a></p>
+<h2>FAQ</h2>
+<p><b>Does a price lock mean my bill can't go up?</b> No. Most locks cover only the base plan rate. Taxes, fees, add-ons and discounts can still change your total.</p>
+<p><b>Will changing my plan cancel my price lock?</b> It can. Verizon resets its 3-year lock when you change myPlan, and some terms void the guarantee if you remove lines or switch to an ineligible plan. Ask before you change anything.</p>
+<p><b>Can I still get Verizon's 3-year price lock?</b> Not on new myPlan enrollments after June 16, 2026. Customers who enrolled earlier keep it for their original term. Verizon Prepaid plans still advertise a 3-year lock.</p>
+<p><b>Is a 5-year guarantee a contract?</b> Xfinity says its 5-year guarantee has no annual contract, so you can cancel anytime. Always confirm the terms for your plan.</p>
+<h2>Bottom line</h2>
+<p>A price lock protects one line of your bill, not the total. Read the exclusions, protect your discounts, and ask before changing plans.</p>
+<p><a href="https://www.feearmor.com/intake"><b>Send us your bill. No savings, no fee.</b></a></p>
+<p><b>Related reading:</b></p>
+<ul>
+<li><a href="https://www.feearmor.com/blog/t-mobile-telco-recovery-fee">T-Mobile Telco Recovery Fee: How to Lower It</a></li>
+<li><a href="https://www.feearmor.com/blog/verizon-economic-adjustment-charge">Verizon Economic Adjustment Charge: How to Reduce It</a></li>
+<li><a href="https://www.feearmor.com/blog/retention-department-script">Retention Department Script: What to Say, Word for Word</a></li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>Verizon, 3-year price lock announcement (Apr 2025): <a href="https://www.verizon.com/about/news/accelerating-customer-first-strategy-3-year-price-lock-and-free-phone">https://www.verizon.com/about/news/accelerating-customer-first-strategy-3-year-price-lock-and-free-phone</a></li>
+<li>Droid Life, Verizon ends myPlan 3-year price lock for enrollments from June 16, 2026: <a href="https://www.droid-life.com/?p=324452">https://www.droid-life.com/?p=324452</a></li>
+<li>WhistleOut, Price lock vs. price guarantee (2026): <a href="https://www.whistleout.com/CellPhones/Guides/price-lock-vs-price-guarantee">https://www.whistleout.com/CellPhones/Guides/price-lock-vs-price-guarantee</a></li>
+<li>Engadget, Verizon price lock caveats (autopay discounts): <a href="https://www.engadget.com/mobile/smartphones/verizon-just-announced-a-three-year-price-lock-plan-but-there-are-caveats-182320983.html">https://www.engadget.com/mobile/smartphones/verizon-just-announced-a-three-year-price-lock-plan-but-there-are-caveats-182320983.html</a></li>
+<li>Android Authority, Verizon and T-Mobile price lock terms: <a href="https://www.androidauthority.com/price-lock-guarantees-3556083/">https://www.androidauthority.com/price-lock-guarantees-3556083/</a></li>
+<li>T-Mobile, Price Lock exclusions (press release terms): <a href="https://www.t-mobile.com/news/un-carrier/un-carrier-move-phone-freedom">https://www.t-mobile.com/news/un-carrier/un-carrier-move-phone-freedom</a></li>
+<li>Droid Life, T-Mobile Experience plans exclude taxes and fees (Apr 2025): <a href="https://www.droid-life.com/2025/04/22/t-mobile-new-experience-plans-taxes-fees/">https://www.droid-life.com/2025/04/22/t-mobile-new-experience-plans-taxes-fees/</a></li>
+<li>Xfinity, What to Know About the 5-Year Price Guarantee: <a href="https://www.xfinity.com/hub/internet/5-year-price-guarantee">https://www.xfinity.com/hub/internet/5-year-price-guarantee</a></li>
+<li>Comcast press release, 5-year price guarantee (Apr 2025): <a href="https://corporate.comcast.com/press/releases/comcast-launches-five-year-guarantee-for-xfinity-internet-customers">https://corporate.comcast.com/press/releases/comcast-launches-five-year-guarantee-for-xfinity-internet-customers</a></li>
+</ul>
+"""},
+  "es": {
+   "title": 'Garantía de precio fijo: 4 cláusulas que debe leer',
+   "desc": 'La garantía de precio fijo no cubre toda su factura. Lea estas 4 cláusulas sobre cargos, descuentos, cambios de plan y requisitos antes de confiar.',
+   "summary": 'La garantía de precio fijo no cubre toda su factura. Lea estas 4 cláusulas sobre cargos, descuentos, cambios de plan y requisitos antes de confiar.',
+   "body": """
+<h2>Respuesta rápida</h2>
+<p>Una garantía o congelación de precio ("price lock") normalmente solo congela la tarifa base de su plan. Los impuestos, los cargos de la compañía, los recargos, los descuentos y los extras casi siempre quedan fuera, así que su factura total puede subir de todos modos. Antes de confiar en una garantía, lea cuatro cláusulas: qué queda excluido, si sus descuentos están protegidos, qué cambios la cancelan o la reinician y si de verdad califica. Si su factura subió, los cargos excluidos son donde hay que reclamar.</p>
+<p><b>¿Prefiere que lo hagamos por usted? Si no ahorra, no paga.</b> → <a href="https://www.feearmor.com/intake">Envíenos su factura</a></p>
+<h2>Por qué existen estas garantías (y por qué la factura sube igual)</h2>
+<p>Las garantías de precio se volvieron muy populares en 2025. Verizon lanzó en abril de 2025 una garantía de 3 años en sus planes myPlan y myHome, y Comcast presentó ese mismo mes una garantía de 5 años para clientes nuevos de Xfinity Internet. Los planes Experience de T-Mobile también traen una garantía de 5 años en llamadas, mensajes y datos.</p>
+<p>El truco está en las definiciones. Los términos de Verizon aplican la garantía a la tarifa base de llamadas, mensajes y datos, y excluyen impuestos, cargos, recargos, descuentos o promociones adicionales y servicios de terceros. Los términos de T-Mobile también excluyen impuestos y cargos, promociones temporales, cobros por uso y servicios de terceros. Mientras tanto, en 2026 las compañías siguieron subiendo los cargos que quedan fuera de la garantía. Nuestras guías sobre el <a href="https://www.feearmor.com/es/blog/t-mobile-telco-recovery-fee">T-Mobile Telco Recovery Fee</a> y el <a href="https://www.feearmor.com/es/blog/verizon-cargo-ajuste-economico">cargo de ajuste económico de Verizon</a> muestran cómo crecen esas líneas.</p>
+<p>Las garantías también pueden desaparecer. Desde el 16 de junio de 2026, Verizon dejó de ofrecer la garantía de 3 años a quienes se inscriben en myPlan; quienes se inscribieron antes la conservan por sus 3 años originales.</p>
+<h2>Cómo revisar qué cubre su garantía</h2>
+<ol>
+<li><b>Busque el nombre de la garantía y la fecha de inicio.</b> Revise la confirmación de su pedido, su cuenta en línea o los detalles del plan.</li>
+<li><b>Busque los términos de la compañía.</b> En el sitio de su proveedor, busque los términos de "price lock" o "price guarantee" y guarde una copia o captura.</li>
+<li><b>Compare dos facturas.</b> Ponga su primera factura con la garantía junto a la más reciente.</li>
+<li><b>Separe el aumento.</b> Distinga el cargo del plan de los impuestos, cargos de la compañía, extras y descuentos. Si el cargo del plan es igual, el aumento vino de lo que no cubre la garantía.</li>
+<li><b>Revise sus descuentos.</b> Vea si el descuento por pago automático o por paquete bajó o desapareció.</li>
+<li><b>Revise los cambios recientes.</b> Anote cualquier cambio de plan o de líneas desde que se inscribió, porque eso puede reiniciar o cancelar la garantía.</li>
+</ol>
+<h2>Las 4 cláusulas que debe leer primero</h2>
+<p><b>Cláusula 1: Qué queda excluido.</b> Espere que impuestos, cargos del gobierno, cargos de la compañía, recargos y servicios de terceros queden fuera. Esas líneas pueden seguir subiendo.</p>
+<p><b>Cláusula 2: Descuentos y promociones.</b> En general, la garantía protege la tarifa base, no los descuentos. Cuando Verizon anunció su garantía, la prensa señaló que la letra pequeña no protegía los descuentos por pago automático, así que un cambio en ese descuento podía subir la factura. Los términos de Verizon también excluyen descuentos y promociones adicionales.</p>
+<p><b>Cláusula 3: Qué la cancela, la reinicia o la termina.</b> Verizon dijo que cambiar de myPlan reinicia la garantía de 3 años. Un análisis de los términos encontró que la garantía puede anularse si quita líneas o pasa a un plan que no califica. En los planes Experience de T-Mobile, agregar o cambiar líneas no extiende ni reinicia el plazo de 5 años.</p>
+<p><b>Cláusula 4: Quién califica.</b> Muchas garantías son solo para clientes nuevos o ciertos planes. La garantía de 5 años de Xfinity es para clientes nuevos de Xfinity Internet y requiere factura electrónica, sin contrato anual. La garantía de Verizon para planes pospago ahora solo aplica a clientes de myPlan inscritos antes del 16 de junio de 2026.</p>
+<div style="overflow-x:auto;margin:0 0 16px">
+<table style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Garantía</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Duración</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Exclusiones comunes</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Quién la tiene</th><th style="text-align:left;border-bottom:2px solid var(--lime);padding:8px">Qué pedir</th></tr></thead>
+<tbody>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Verizon myPlan</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">3 años</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Impuestos, cargos, recargos, descuentos/promociones adicionales, terceros</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Clientes de myPlan inscritos antes del 16 de junio de 2026</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Confirmar la fecha de fin; pedir crédito si subió la tarifa base</td></tr>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Verizon Prepaid</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">3 años</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Impuestos y cargos</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Planes prepago de Verizon</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Confirmar que la tarifa base no cambió</td></tr>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">T-Mobile planes Experience</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">5 años</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Impuestos y cargos; cubre llamadas, mensajes, datos</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Clientes en planes Experience</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Pedir crédito si subió un cargo de la compañía</td></tr>
+<tr><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Xfinity, garantía de 5 años</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">5 años</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Revise sus términos; requiere factura electrónica</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Clientes nuevos de Xfinity Internet</td><td style="border-bottom:1px solid rgba(127,127,127,.3);padding:8px;vertical-align:top">Confirmar que la garantía está en su cuenta</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Qué decir al llamar</h2>
+<div class="callout"><b>Usted:</b> Hola, tengo una garantía de precio, pero mi factura subió. Quiero entender por qué.</div>
+<div class="callout"><b>Representante:</b> El precio de su plan no cambió. El aumento es por cargos.</div>
+<div class="callout"><b>Usted:</b> Entiendo que esos no están cubiertos. Quiero hablar con el departamento de retención sobre el total que estoy pagando.</div>
+<div class="callout"><b>Representante:</b> Un momento.</div>
+<div class="callout"><b>Usted:</b> Mi factura total subió [cantidad] desde que me inscribí. Vi [oferta de la competencia] por [precio]. ¿Qué pueden hacer para que mi total vuelva a lo que era?</div>
+<div class="callout"><b>Representante:</b> Le puedo ofrecer un crédito mensual.</div>
+<div class="callout"><b>Usted:</b> Gracias. ¿Me confirma que aceptar este crédito no cambia mi plan ni reinicia o cancela mi garantía? Y por favor confírmeme la fecha en que termina.</div>
+<div class="callout"><b>Representante:</b> No afecta su plan.</div>
+<div class="callout"><b>Usted:</b> Perfecto. Por favor anótelo en mi cuenta y deme un número de referencia.</div>
+<p>Para más frases útiles, vea nuestro <a href="https://www.feearmor.com/es/blog/guion-departamento-de-retencion">guion para el departamento de retención</a>.</p>
+<h2>Ejemplo: la garantía se cumplió, la factura no</h2>
+<p><i>Ejemplo (hipotético, con números redondos):</i> El cargo del plan de una familia no cambia gracias a la garantía, pero los cargos de la compañía suben y el descuento por pago automático desaparece tras cambiar la forma de pago. El total sube aunque la garantía "funcionó". Tras llamar a retención, reciben un crédito de $30 al mes y les devuelven el descuento, sin cambiar de plan.</p>
+<p><b>Cuentas claras:</b> Ahorrar $30 al mes = $360 al año. Nuestra tarifa de 40% es $144. Usted se queda con $216 el primer año y con el 100% después. <a href="https://www.feearmor.com/intake"><b>Envíenos su factura. Si no ahorra, no paga.</b></a></p>
+<p><b>¿Ayuda a sus padres con sus facturas?</b> Podemos hacer la llamada en español por ellos.</p>
+<h2>Preguntas frecuentes</h2>
+<p><b>¿Una garantía de precio significa que mi factura no puede subir?</b> No. La mayoría solo cubre la tarifa base. Impuestos, cargos, extras y descuentos pueden cambiar el total.</p>
+<p><b>¿Cambiar de plan cancela mi garantía?</b> Puede ser. Verizon reinicia su garantía de 3 años si cambia de myPlan, y algunos términos la anulan si quita líneas o pasa a un plan que no califica. Pregunte antes de cambiar.</p>
+<p><b>¿Todavía puedo obtener la garantía de 3 años de Verizon?</b> No en inscripciones nuevas a myPlan desde el 16 de junio de 2026. Quienes se inscribieron antes la conservan por su plazo original. Los planes prepago de Verizon todavía anuncian una garantía de 3 años.</p>
+<p><b>¿Una garantía de 5 años es un contrato?</b> Xfinity dice que su garantía de 5 años no tiene contrato anual, así que puede cancelar cuando quiera. Confirme siempre los términos de su plan.</p>
+<h2>En resumen</h2>
+<p>Una garantía de precio protege una línea de su factura, no el total. Lea las exclusiones, cuide sus descuentos y pregunte antes de cambiar de plan.</p>
+<p><a href="https://www.feearmor.com/intake"><b>Envíenos su factura. Si no ahorra, no paga.</b></a></p>
+<p><b>Lecturas relacionadas:</b></p>
+<ul>
+<li><a href="https://www.feearmor.com/es/blog/t-mobile-telco-recovery-fee">T-Mobile Telco Recovery Fee: cómo reducirla</a></li>
+<li><a href="https://www.feearmor.com/es/blog/verizon-cargo-ajuste-economico">Verizon Economic Adjustment Charge: cómo reducirlo</a></li>
+<li><a href="https://www.feearmor.com/es/blog/guion-departamento-de-retencion">Guion para el departamento de retención</a></li>
+</ul>
+<h2>Fuentes</h2>
+<ul>
+<li>Verizon, anuncio de la garantía de 3 años (abril 2025): <a href="https://www.verizon.com/about/news/accelerating-customer-first-strategy-3-year-price-lock-and-free-phone">https://www.verizon.com/about/news/accelerating-customer-first-strategy-3-year-price-lock-and-free-phone</a></li>
+<li>Droid Life, Verizon termina la garantía de 3 años de myPlan desde el 16 de junio de 2026: <a href="https://www.droid-life.com/?p=324452">https://www.droid-life.com/?p=324452</a></li>
+<li>WhistleOut, Price lock vs. price guarantee (2026): <a href="https://www.whistleout.com/CellPhones/Guides/price-lock-vs-price-guarantee">https://www.whistleout.com/CellPhones/Guides/price-lock-vs-price-guarantee</a></li>
+<li>Engadget, salvedades de la garantía de Verizon: <a href="https://www.engadget.com/mobile/smartphones/verizon-just-announced-a-three-year-price-lock-plan-but-there-are-caveats-182320983.html">https://www.engadget.com/mobile/smartphones/verizon-just-announced-a-three-year-price-lock-plan-but-there-are-caveats-182320983.html</a></li>
+<li>Android Authority, términos de Verizon y T-Mobile: <a href="https://www.androidauthority.com/price-lock-guarantees-3556083/">https://www.androidauthority.com/price-lock-guarantees-3556083/</a></li>
+<li>T-Mobile, exclusiones de Price Lock: <a href="https://www.t-mobile.com/news/un-carrier/un-carrier-move-phone-freedom">https://www.t-mobile.com/news/un-carrier/un-carrier-move-phone-freedom</a></li>
+<li>Droid Life, planes Experience de T-Mobile (abril 2025): <a href="https://www.droid-life.com/2025/04/22/t-mobile-new-experience-plans-taxes-fees/">https://www.droid-life.com/2025/04/22/t-mobile-new-experience-plans-taxes-fees/</a></li>
+<li>Xfinity, garantía de precio de 5 años: <a href="https://www.xfinity.com/hub/internet/5-year-price-guarantee">https://www.xfinity.com/hub/internet/5-year-price-guarantee</a></li>
+<li>Comcast, comunicado de la garantía de 5 años (abril 2025): <a href="https://corporate.comcast.com/press/releases/comcast-launches-five-year-guarantee-for-xfinity-internet-customers">https://corporate.comcast.com/press/releases/comcast-launches-five-year-guarantee-for-xfinity-internet-customers</a></li>
+</ul>
+"""},
+ },
+ {
   "slug": "bill-charges-to-question-2027", "es_slug": "cargos-a-revisar-antes-de-2027", "date": "2026-11-23",
   "en": {
    "title": "10 Bill Charges to Question Before 2027 Arrives",
